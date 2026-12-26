@@ -1,0 +1,6 @@
+{
+  "name": "شيخ الروح",
+  "description": "تطبيق ديني هادئ يقدم آيات قرآنية وتفسيرها الميسر، والأحاديث النبوية الصحيحة، وبوصلة دقيقة لتحديد اتجاه القبلة من أي مكان في العالم.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
